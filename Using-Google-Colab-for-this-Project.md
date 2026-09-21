@@ -1,3 +1,4 @@
+```python
 %pip -q install -U gdown
 
 import gdown
@@ -25,3 +26,4 @@ with zipfile.ZipFile(zip_path, "r") as zip_ref:
 expected_file = Path("../data/csv_files/train/train_base.csv")
 print("Extraction directory:", extract_dir.resolve())
 print("Training file exists:", expected_file.exists())
+```
